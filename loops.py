@@ -33,4 +33,9 @@ for i in range(1, 6):
 for i in range(1, 200):
     if i == 22:
         break      # stops the loop
-    print(i)           
+    print(i) 
+
+total = 13
+for i in range(1, 7):
+    total += i
+print(total)        # 15  (1+2+3+4+5)          
