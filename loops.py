@@ -38,4 +38,4 @@ for i in range(1, 200):
 total = 13
 for i in range(1, 7):
     total += i
-print(total)        # 15  (1+2+3+4+5)          
+print(total)        
