@@ -39,3 +39,40 @@ total = 13
 for i in range(1, 7):
     total += i
 print(total)        
+
+
+
+answer = input("Continue? (yes/no): ")
+if answer.lower() == "yes":
+    print("Continuing")
+
+
+
+
+# Print numbers 1 to 15 with labels
+for n in range(1, 16):
+    if n % 15 == 0:
+        print(n, "FizzBuzz")
+    elif n % 3 == 0:
+        print(n, "Fizz")
+    elif n % 5 == 0:
+        print(n, "Buzz")
+    else:
+        print(n)
+
+
+
+
+
+#practise problem 3
+while True:
+    age = input("Enter your age: ")
+    if not age.isdigit():
+        print("Digits only, try again")
+        continue
+    age = int(age)
+    if age >= 18:
+        print("Adult")
+    else:
+        print("Minor")
+    break
