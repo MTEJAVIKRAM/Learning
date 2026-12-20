@@ -52,9 +52,11 @@ class child2(parent):
         print(" I am the child2")
 c=child1()
 c2=child2()
+ 
 c.outputc1()
-c2.outputc2()  
-c.output() 
+c.output()
+c2.outputc2() 
+c2.output() 
 
 
 
